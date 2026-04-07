@@ -1,0 +1,81 @@
+/* --- ESTILOS GERAIS --- */
+        body {
+            background-color: #000; /* Fundo preto como na imagem */
+            display: flex;
+            justify-content: center; /* Centraliza a barra horizontalmente */
+            align-items: center;    /* Centraliza a barra verticalmente */
+            height: 100vh;
+            margin: 0;
+            font-family: sans-serif;
+        }
+
+        /* --- ESTILOS DA BARRA DE PESQUISA (CSS) --- */
+        .search-container {
+            position: relative;
+            display: flex;
+            align-items: center;
+            width: 300px; /* Largura ajustável */
+            height: 40px;
+            background-color: white; /* Cor de fundo da barra */
+            border-radius: 20px;    /* Arredondamento igual à imagem */
+            overflow: hidden;         /* Esconde o resto do botão redondo */
+            box-shadow: 0 4px 6px rgba(255, 255, 255, 0.1); /* Sombra sutil branca */
+        }
+
+        /* O campo de input de texto */
+        .search-input {
+            flex: 1; /* Ocupa todo o espaço disponível */
+            border: none;
+            padding: 0 15px; /* Espaçamento interno */
+            font-size: 16px;
+            color: #ccc; /* Cor do texto de placeholder (cinza claro) */
+            outline: none; /* Remove a borda de foco padrão */
+        }
+
+        /* Customizando o placeholder para cinza como na imagem */
+        .search-input::placeholder {
+            color: #ccc;
+        }
+
+        /* O botão redondo vermelho */
+        .search-button {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%; /* Faz o botão ser redondo */
+            background-color: #e60023; /* Vermelho vivo como na imagem */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer; /* Define o cursor para "mãozinha" (padrão do navegador) */
+            border: none;
+            padding: 0;
+            position: absolute; /* Para alinhar exatamente na borda */
+            right: 0; /* Alinha à direita */
+            transition: background-color 0.2s; /* Transição suave na cor */
+        }
+
+        /* O ícone da lupa (criado com CSS) */
+        .search-icon {
+            width: 14px;
+            height: 14px;
+            border: 2px solid white; /* Borda branca grossa */
+            border-radius: 50%; /* Círculo da lupa */
+            position: relative;
+        }
+
+        /* O cabo da lupa */
+        .search-icon::after {
+            content: '';
+            position: absolute;
+            width: 8px;
+            height: 2px;
+            background-color: white; /* Cor do cabo */
+            bottom: -3px;
+            right: -3px;
+            transform: rotate(45deg); /* Gira o cabo */
+        }
+
+        /* Efeito de hover no botão (muda a cor ligeiramente) */
+        .search-button:hover {
+            background-color: #c4001c; /* Vermelho mais escuro no hover */
+        }
